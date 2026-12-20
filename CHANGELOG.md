@@ -1,5 +1,22 @@
 # @ai-hero/sandcastle
 
+## 0.13.0
+
+### Minor Changes
+
+- 5455b93: Use an available environment pr skill for final pull request descriptions, with fresh loading, explicit selection precedence and target-template preservation. Add a local final-PR preparation command while keeping official Hibernate preparation strict.
+
+### Patch Changes
+
+- c70820f: Fix README Quick start: correct the mislabelled `// 3.` comment to `// 4.` under step 4, and reword step 3 to copy `.sandcastle/.env.example` to `.sandcastle/.env` before filling in values, matching the command order.
+- 27aa174: Clarify generated coding standards with scoped Hibernate ORM maintainer-review lessons, exact source links, and supported-JDK constraints.
+- 0b9dda2: Embed the pinned Sandcastle coding standards in review prompts, including reviews of external repositories without Sandcastle files.
+- 9aa50e6: Route pinned standards by target repository for implementation and review. Keep Sandcastle TypeScript guidance out of Hibernate prompts and include selected profiles in recovery fingerprints.
+- a2b102f: Stop automatic branch updates before integrating divergent histories, retaining fast-forward and no-op behavior. Clarify scoped Hibernate review lessons, persistence and extension-contract tests, and branch-update terminology.
+- ff0b4ab: Apply repository-specific standards during exploration as well as implementation and review, include recent scoped Hibernate review lessons, and verify the pinned standards revision before starting an agent. Also load the selected PR-writing skill afresh when preparing official Hibernate descriptions, preserving upstream contribution text.
+- 413ac0a: Document verification of saved handoff artifacts independently of browser download events, including request identity and live-run checks.
+- 7ce6874: Carry target and upstream repository identity into exploration, implementation, PR fixes and review so pinned standards select the correct project profiles throughout reusable workflow queues.
+
 ## 0.12.0
 
 ### Minor Changes
